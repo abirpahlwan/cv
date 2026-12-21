@@ -5,6 +5,7 @@ import { Analytics } from '@vercel/analytics/next'
 import { Navigation } from '@/components/navigation'
 import { Footer } from '@/components/footer'
 import { PortfolioAssistant } from '@/components/portfolio-assistant'
+import { NarratorGuide } from '@/components/narrator-guide'
 import './globals.css'
 
 import { Geist_Mono, Geist_Mono as V0_Font_Geist_Mono } from 'next/font/google'
@@ -49,6 +50,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <PortfolioAssistant />
+        <NarratorGuide />
         <Analytics />
       </body>
     </html>
