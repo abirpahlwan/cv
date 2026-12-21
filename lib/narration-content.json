@@ -1,0 +1,26 @@
+{
+  "/": {
+    "title": "Home",
+    "transcript": "Welcome to Pahlwan's portfolio. A quick note before we begin: this is a guided tour, not a test. Use the navigation at the top to visit About, Portfolio, Resume, or Contact. You can also scroll at your own pace; the audio will never move the page for you. On this page, start with the introduction, then scroll down for featured work and areas of expertise. The Smart Bangladesh event page is linked near the bottom. Choose a section, and I'll meet you there."
+  },
+  "/about": {
+    "title": "About",
+    "transcript": "This is the About page: a little context behind the code. Scroll to explore Pahlwan's professional background, current role, and earlier work. Further down, you'll find technical skills, interests, and education. Nothing here requires a particular order. If a subject catches your eye, take your time, then use the top navigation to continue to the Portfolio or Resume."
+  },
+  "/portfolio": {
+    "title": "Portfolio",
+    "transcript": "Here is the Portfolio: a collection of projects from games and enterprise software to augmented reality and blockchain research. Scroll through the project cards to read the highlights and technologies. Some entries include a link to the project itself. Near the end, you'll find awards and a contact invitation. Pick a project that interests you; the page is quite happy to wait."
+  },
+  "/resume": {
+    "title": "Resume",
+    "transcript": "This is the Resume page, arranged for a leisurely review rather than a dramatic reveal. You can download the full CV near the top. Scroll down for work experience, education, certifications, and technical skills. Contact information appears near the end. Use the page's headings as landmarks, or jump to another section whenever you like."
+  },
+  "/contact": {
+    "title": "Contact",
+    "transcript": "You've reached Contact. Scroll to the form, then enter your name, email address, subject, and message. When you're ready, use the send button; the form will open your email application with the details prepared. You can also use the email and social links elsewhere on the site. No hurry. A thoughtful message is worth the extra moment."
+  },
+  "/events/smart-bangladesh": {
+    "title": "Smart Bangladesh event",
+    "transcript": "This page looks ahead to the Smart Bangladesh 2041 vision. The countdown is at the top. Scroll down to explore the four pillars: Smart Citizen, Smart Economy, Smart Government, and Smart Society. Each describes a different part of a digitally empowered future. At the bottom, you'll find an invitation to get in touch and discuss building toward it."
+  }
+}
